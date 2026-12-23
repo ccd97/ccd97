@@ -21,7 +21,7 @@
   </g>
   <text x="16" y="65" fill="#c0ccc0" font-size="11" class="sans">Archive of my open-source projects, tools, and experimental</text>
   <text x="16" y="80" fill="#c0ccc0" font-size="11" class="sans">codebases on GitHub.</text>
-  <text x="16" y="104" fill="#d7b780" font-size="9.2" font-weight="500" class="mono">Open Source</text>
+  <text x="16" y="104" fill="#d7b780" font-size="9.2" font-weight="500" class="mono">Open Source  ·  14 Repos</text>
   <g transform="translate(327.5, 94.5) scale(0.74)">
     <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" fill="#8ea196"/>
   </g>
